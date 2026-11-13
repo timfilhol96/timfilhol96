@@ -1,4 +1,4 @@
-### Hi, I'm Timothee 👋
+### Hi, I'm Timothée 👋
 
 Senior Data Scientist in Singapore. I build machine learning on large-scale time-series data, and I like taking models all the way from a messy dataset to something that holds up under external validation.
 
