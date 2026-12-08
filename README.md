@@ -14,7 +14,7 @@ Senior Data Scientist in Singapore. I build machine learning on large-scale time
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Concertly**](https://concertly-app.vercel.app/) · [code](https://github.com/timfilhol96/concertly) | Progressive web app for logging the live shows you've been to. Pulls setlists and openers from setlist.fm, then turns your history into stats, a concert map, a shareable year-in-review card and a friends leaderboard | TanStack Start, TypeScript, Supabase, Vercel |
+| [**Concertly**](https://concertly-app.vercel.app/) · [code](https://github.com/timfilhol96/concertly) | Progressive web app for logging the live shows you've been to. Pulls setlists and openers from setlist.fm, then turns your history into stats, a shareable year-in-review card and a friends leaderboard | TanStack Start, TypeScript, Supabase, Vercel |
 | [**Spinsight**](https://spinsight-app.vercel.app/) · [code](https://github.com/timfilhol96/spinsight) | Stats on your Discogs record collection, plus a picker that suggests what to play next based on mood, weather, time of day and listening history. Friends sign in with their own Discogs account, and the whole app takes on the colour of the vinyl pressing you're looking at | TanStack Start, TypeScript, Supabase, Vercel |
 
 ---
